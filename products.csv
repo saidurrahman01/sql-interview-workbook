@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,unit_cost,launch_date
+1,Ergonomic Desk Chair,Home Office,189.00,104.00,2024-02-15
+2,Standing Desk Converter,Home Office,149.00,82.00,2024-02-01
+3,Laptop Stand,Home Office,39.00,15.50,2024-11-11
+4,Monitor Light Bar,Home Office,45.00,19.00,2024-07-21
+5,Desk Organizer,Home Office,24.00,8.90,2024-03-13
+6,Cable Management Kit,Home Office,18.00,5.40,2024-03-12
+7,Pour-Over Coffee Set,Kitchen,42.00,17.00,2025-10-06
+8,Glass Food Containers (10),Kitchen,36.00,14.20,2024-05-10
+9,Chef Knife 8in,Kitchen,58.00,24.00,2024-11-20
+10,Bamboo Cutting Board,Kitchen,22.00,7.80,2024-02-21
+11,Insulated Water Bottle,Kitchen,28.00,9.60,2024-11-11
+12,Linen Throw Blanket,Home Decor,64.00,26.00,2024-05-03
+13,Ceramic Vase Set,Home Decor,38.00,14.00,2024-05-25
+14,Wall Clock Minimal,Home Decor,32.00,11.50,2025-12-21
+15,Scented Soy Candle,Home Decor,19.00,5.10,2024-05-14
+16,Indoor Plant Pot (3),Home Decor,34.00,12.40,2024-09-08
+17,Wireless Earbuds,Electronics,79.00,41.00,2024-03-24
+18,Portable Charger 20000mAh,Electronics,49.00,24.50,2024-06-27
+19,Bluetooth Speaker,Electronics,69.00,35.00,2024-06-08
+20,USB-C Hub 7-in-1,Electronics,44.00,19.80,2024-07-15
+21,Smart LED Bulb (4),Electronics,39.00,16.00,2025-09-06
+22,Dot Grid Notebook,Stationery,16.00,4.20,2024-08-12
+23,Fountain Pen,Stationery,29.00,10.50,2024-12-26
+24,Weekly Planner 2027,Stationery,21.00,6.30,2024-06-20
+25,Sticky Notes Pack,Stationery,9.00,2.10,2024-02-25
+26,Yoga Mat,Fitness,42.00,15.00,2024-04-28
+27,Resistance Bands Set,Fitness,26.00,8.20,2024-01-11
+28,Adjustable Dumbbells,Fitness,129.00,74.00,2025-09-09
+29,Foam Roller,Fitness,24.00,8.00,2024-09-04
+30,Travel Desk Kit,Home Office,59.00,27.00,2026-06-20

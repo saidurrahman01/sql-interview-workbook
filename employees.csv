@@ -1,0 +1,16 @@
+employee_id,full_name,department,job_title,manager_id,hire_date,salary
+1,Hannah Cole,Management,CEO,,2021-03-01,160000
+2,Marcus Reed,Operations,Head of Operations,1,2021-06-14,118000
+3,Aditi Rao,Data,Head of Data,1,2022-01-10,124000
+4,Jonas Weber,Marketing,Head of Marketing,1,2022-04-04,115000
+5,Grace Okoye,Operations,Warehouse Lead,2,2022-09-19,72000
+6,Tom Fletcher,Operations,Logistics Coordinator,2,2023-02-06,58000
+7,Leila Haddad,Customer Support,Support Manager,2,2022-11-01,74000
+8,Kevin O'Brien,Customer Support,Support Agent,7,2024-01-15,46000
+9,Nadia Islam,Customer Support,Support Agent,7,2024-08-05,46000
+10,Pedro Alves,Data,Data Analyst,3,2023-05-22,82000
+11,Sophie Martin,Data,Senior Data Analyst,3,2022-07-11,126000
+12,Imran Qureshi,Data,Junior Data Analyst,10,2025-02-03,61000
+13,Lucy Turner,Marketing,Content Marketer,4,2023-09-04,64000
+14,Felix Braun,Marketing,Performance Marketer,4,2024-03-18,78000
+15,Amara Eze,Operations,Logistics Coordinator,2,2025-06-02,58000
