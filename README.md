@@ -16,6 +16,10 @@ made up. Any match with a real person or business is a coincidence.
 - `setup_sqlite.sql` — same data for SQLite / DB Browser for SQLite.
 - `customers.csv`, `products.csv`, `employees.csv`, `orders.csv`,
   `order_items.csv` — the same data as plain CSV files.
+- `solutions_postgresql.sql` — all 50 workbook solutions with their
+  expected outputs, so you can run and check every answer yourself.
+- `VALIDATION_REPORT.md` — how the solutions and expected outputs were
+  verified against this dataset (14 Dec 2026).
 
 ## Size
 
@@ -34,11 +38,13 @@ made up. Any match with a real person or business is a coincidence.
 ## Quick start (SQLite)
 
 Create a new database in DB Browser for SQLite and run
-`setup_sqlite.sql`. Note: 35 of the 50 workbook solutions run
-unchanged in SQLite. The rest use PostgreSQL-only syntax (ILIKE,
-DATE literals, :: casts, DATE_TRUNC, PERCENTILE_CONT,
-generate_series, DISTINCT ON), so PostgreSQL is recommended
-for the full workbook.
+`setup_sqlite.sql`. Note: 33 of the 50 workbook solutions run
+unchanged in SQLite with the same results. Two more (Problems 19
+and 39) run but need `julianday()` for date differences in SQLite,
+because subtracting date text gives wrong answers there. The rest
+use PostgreSQL-only syntax (ILIKE, DATE literals, :: casts,
+DATE_TRUNC, PERCENTILE_CONT, generate_series, DISTINCT ON), so
+PostgreSQL is recommended for the full workbook.
 
 ## Revenue rule used in the workbook
 
@@ -50,6 +56,7 @@ not products.unit_price.
 
 ## Licence
 
-Free for your personal learning. Do not resell or re-upload these
-files as your own product. You may publish your own solutions and
-short excerpts with credit.
+Licensed for your personal learning (or one classroom/teaching use
+you run yourself). Please do not resell, re-upload or share the
+files. You may publish your own solutions and short excerpts with
+credit.
